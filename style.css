@@ -110,4 +110,53 @@ footer {
         max-width: 350px;
     }
 
+}.porque {
+    background-color: #111;
+}
+
+.beneficios {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.beneficio {
+    background-color: #222;
+    padding: 30px;
+    width: 280px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.beneficio h3 {
+    color: #d4af37;
+    font-size: 22px;
+}
+
+.beneficio p {
+    line-height: 1.6;
+}.galeria {
+    background-color: #181818;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.fotos img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.fotos img:hover {
+    transform: scale(1.05);
 }
